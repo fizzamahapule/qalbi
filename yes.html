@@ -1,0 +1,68 @@
+<html>
+    <style>
+        body{
+            text-align: center;
+            background-color: rgb(252, 184, 225);
+        }
+        .glow-text{
+          color: #fff;
+          font-weight: bold;
+          text-shadow:
+           0 0 10px #ff85a1,
+          0 0 20px #ff85a1,
+          0 0 30px #f72585;
+          transition: 0.3s ease-in-out;
+
+        }
+        .glow-text:hover:{
+            text-shadow: 0 0 10px #ff85a1,
+            0 0 20px #ff85a1,
+            0 0 60px #f72585;
+        }
+
+        button{
+        background-color: rgb(241, 215, 231);
+        color: rgb(0, 0, 0);
+       border: 5px solid rgb(253, 119, 199);
+        border-radius: 20px;
+        height: 100px;
+        width: 250px;
+        padding: 5px;
+
+    }
+    button:hover{
+     background-color: rgb(253, 119, 199);
+    }
+    img{
+        border: 5px solid rgb(253, 119, 199);
+        border-radius: 40px;
+
+    }
+    
+    .image-container {
+  position: relative;
+  width: 300px; 
+  margin-left: 35%;
+}
+
+.hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease; 
+}
+
+.image-container:hover .hover-img {
+  opacity: 1;
+}
+    </style>
+    <body>
+        <div class="image-container">
+        <img src="images/OIP.jpg" height="400" width="450" class="base-img">
+        <img src="images/heart.jpg" height="400" width="450" class="hover-img">
+        </div>
+        <h1 class="glow-text">AWWWW!!  I KNEW IT </h1>
+        <a href="message.html"><button><h2>CUTU GO AHEAD</h2></button></a>
+    </body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love Board</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle, #ffafbd, #ffc3a0); /* Soft pink/peach glow */
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        /* The Board Container */
+        .board {
+            text-align: center;
+            position: relative;
+            height: 100px;
+            width: 80%;
+        }
+
+        /* The Lyrics Animation */
+        .lyric-text {
+            font-size: 3rem;
+            font-style: italic;
+            position: absolute;
+            width: 100%;
+            left: 0;
+            opacity: 0;
+            animation: fadeLoop 16s infinite; /* Change duration based on number of phrases */
+        }
+
+        /* Staggering the timing for each phrase */
+        .phrase-1 { animation-delay: 0s; }
+        .phrase-2 { animation-delay: 4s; }
+        .phrase-3 { animation-delay: 8s; }
+        .phrase-4 { animation-delay: 12s; }
+
+        @keyframes fadeLoop {
+            0%, 10% { opacity: 0; transform: translateY(10px); }
+            20%, 30% { opacity: 1; transform: translateY(0px); }
+            40%, 100% { opacity: 0; transform: translateY(-10px); }
+        }
+
+        /* Audio Player Styling */
+        .player-container {
+            margin-top: 50px;
+            background: rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+        }
+        button{
+        background-color: #ffafbd;
+        color: rgb(0, 0, 0);
+       border: 1px solid rgb(145, 114, 133);
+        border-radius: 40px;
+        height: 60px;
+        width: 100%;
+        padding: 10px;
+
+    }
+    button:hover{
+     background-color: #fc8398;
+    }
+    </style>
+</head>
+<body>
+<div class="text">
+    <h1>--My SUGARPLUM--</h1><br>
+    
+</div>
+    <div class="board">
+        <div class="lyric-text phrase-1">"Happy New Year...."</div>
+        <div class="lyric-text phrase-2">"Happy Birthday Peach..."</div>
+        <div class="lyric-text phrase-3">"Happy Anniversary Sugarplum..."</div>
+         <div class="lyric-text phrase-4">"Love You !"</div>
+    </div>
+<div class="text">
+    <h4>--Fall in love again and again and again...</h4><br><br>
+</div>
+    <div class="player-container">
+        <audio controls autoplay loop>
+            <source src="images/song2.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div><br><br>
+    <a href="index.html"><button>ALWAYS YOU!!</button></a>
+
+</body>
+</html>
